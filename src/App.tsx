@@ -5,6 +5,9 @@ function App() {
       <h2>LAB-1</h2>
       <p>Ad Soyad: [Kendi Adin]</p>
       <p>Ogrenci No: [Numaran]</p>
+      <p>Bolum: [Bolum Adi]</p>
+      <p>Hobiler: [Hobilerin]</p>
+      <p>Kisa Tanitim: [Kendini kisa tanit]</p>
     </div>
   )
 }
