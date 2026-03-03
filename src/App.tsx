@@ -6,23 +6,23 @@ function App() {
 
       <p>
         <span className="label">Ad Soyad:&nbsp;</span>
-        <span className="value">[Kendi Adin]</span>
+        <span className="value">Omer Faruk Selcuk</span>
       </p>
       <p>
         <span className="label">Ogrenci No:&nbsp;</span>
-        <span className="value">[Numaran]</span>
+        <span className="value">225541031</span>
       </p>
       <p>
         <span className="label">Bolum:&nbsp;</span>
-        <span className="value">[Bolum Adi]</span>
+        <span className="value">Yazilim Muhendisligi</span>
       </p>
       <p>
         <span className="label">Hobiler:&nbsp;</span>
-        <span className="value">[Hobilerin]</span>
+        <span className="value">Spor yapmak, yazilim calismak, resim cizmek</span>
       </p>
 
       <p className="intro">
-        Kisa Tanitim: [Kendini kisa tanit]
+        Kisa Tanitim: Firat Universitesi Yazilim Muhendisligi 3. sinif ogrencisiyim. Java, C#, Python ve web teknolojileriyle projeler gelistiriyor, oyun gelistirme ve yapay zeka tabanli projeler uzerinde kendimi gelistiriyorum.
       </p>
     </div>
   )
