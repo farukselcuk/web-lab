@@ -9,7 +9,7 @@ function App() {
         <div className="container">
           <h1 className="site-title">Omer Faruk Selcuk - Kisisel Portfolyo</h1>
           <nav aria-label="Ana navigasyon">
-            <ul className="nav-list">
+            <ul className="nav-list" role="list">
               <li>
                 <a href="#hakkimda">Hakkimda</a>
               </li>
@@ -29,7 +29,7 @@ function App() {
           <div className="container">
             <h2>Hakkimda</h2>
 
-            <div className="about-layout">
+            <div className="about-content">
               <figure className="profile-figure">
                 <img
                   src="/profil.jpg"
@@ -53,11 +53,20 @@ function App() {
                 </p>
 
                 <h3>Kullandigim Teknolojiler</h3>
-                <ul className="tech-list">
-                  <li>Java, C#, Python</li>
-                  <li>HTML, CSS, React, TypeScript</li>
-                  <li>Unity ile oyun gelistirme</li>
-                  <li>Laravel, temel backend gelistirme</li>
+                <ul
+                  className="skill-tags"
+                  role="list"
+                  aria-label="Beceri etiketleri"
+                >
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Java</li>
+                  <li>C#</li>
+                  <li>Python</li>
+                  <li>Git</li>
                 </ul>
               </div>
             </div>
@@ -68,28 +77,40 @@ function App() {
           <div className="container">
             <h2>Projelerim</h2>
 
-            <div className="projects-grid">
+            <div className="project-grid">
               <article className="project-card">
+                <img
+                  src="/proje1.jpg"
+                  alt="Laravel ile gelistirilmis YOK Atlas bilgilendirme sistemi arayuzu"
+                />
                 <h3>YOK Atlas Bilgilendirme Sistemi</h3>
                 <p>
                   Laravel ile gelistirilmis, ogrencilerin universite ve bolum secim surecini
                   kolaylastirmayi hedefleyen bir web uygulamasi. Scrum Master olarak gorev aldigim
                   takim projesi.
                 </p>
-                <p>
-                  <strong>Teknolojiler:</strong> Laravel, MySQL, HTML, CSS, JavaScript
-                </p>
+                <ul className="skill-tags" role="list">
+                  <li>Laravel</li>
+                  <li>MySQL</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                </ul>
               </article>
 
               <article className="project-card">
+                <img
+                  src="/proje2.jpg"
+                  alt="Pygame ile gelistirilmis 2D oyun ekran goruntusu"
+                />
                 <h3>Pygame ile 2D Oyun</h3>
                 <p>
                   Pygame kutuphanesi kullanilarak gelistirilmis, seviye tabanli 2D oyun. Karakter
                   kontrolu, skor sistemi ve farkli zorluk seviyeleri iceriyor.
                 </p>
-                <p>
-                  <strong>Teknolojiler:</strong> Python, Pygame
-                </p>
+                <ul className="skill-tags" role="list">
+                  <li>Python</li>
+                  <li>Pygame</li>
+                </ul>
               </article>
             </div>
           </div>
